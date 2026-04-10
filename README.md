@@ -1,4 +1,4 @@
-# 📺 DSA with JavaScript — YouTube Series
+# 📺 DSA with JavaScript — by Shiv
 
 A structured series covering **Data Structures & Algorithms** using JavaScript, starting from the basics of the language itself.
 
